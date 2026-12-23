@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "quickinspect",
+  "version": "${version}",
+  "name": "QuickInspect",
+  "description": "Clean client-side HUD card showing block tool requirements, crop growth, and entity/villager info.",
+  "authors": ["InspectDev"],
+  "license": "MIT",
+  "environment": "client",
+  "icon": "assets/quickinspect/icon.png",
+  "entrypoints": {
+    "client": [
+      "com.quickinspect.QuickInspectClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.4.1",
+    "java": ">=25"
+  }
+}
